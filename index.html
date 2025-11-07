@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Redirecting…</title>
+
+  <!-- 1) Meta refresh works even if JS is off -->
+  <meta http-equiv="refresh" content="0; url=https://scanned.page/b3hNFF">
+
+  <!-- 2) JS redirect for better behavior/history -->
+  <script>
+    (function() {
+      var url = "https://scanned.page/b3hNFF";
+      // Preserve UTM/query params from the incoming URL (optional but nice)
+      if (location.search || location.hash) url += (location.search || "") + (location.hash || "");
+      window.location.replace(url);
+    })();
+  </script>
+
+  <!-- SEO hint (optional) -->
+  <link rel="canonical" href="https://scanned.page/b3hNFF">
+</head>
+<body>
+  <p>Redirecting to <a href="https://scanned.page/b3hNFF">https://scanned.page/b3hNFF</a>…</p>
+</body>
+</html>
